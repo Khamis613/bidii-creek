@@ -223,7 +223,7 @@
   "use strict";
 
   /* ===== EDIT THESE DETAILS ===== */
-  var EMAIL = "bidiicreek001@gmail.com";            // where booking requests go
+  var EMAIL = "bidiicreekconservancy001@gmail.com";            // where booking requests go
   var PRICES = { canoe: 500, machine: 1000 }; // per person, in KES
   var NAMES = { canoe: "Canoe ride", machine: "Machine boat ride", restaurant: "Eco restaurant only" };
 
@@ -350,7 +350,7 @@
       window.location.href = "mailto:" + EMAIL +
         "?subject=" + encodeURIComponent("Booking request: " + data.activity + ", " + niceDate) +
         "&body=" + encodeURIComponent(body.join("\n"));
-      showStatus("Thank you, " + data.name.split(" ")[0] + "! Your email app should now open with your booking ready to send. We will call you on " + data.phone + " to confirm.");
+      showStatus("Thank you, " + data.name.split(" ")[0] + "! We will call you on " + data.phone + " to confirm on tide times.");
       return;
     }
 

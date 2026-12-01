@@ -124,6 +124,7 @@ collections:
                   - Mashujaa Day
                   - Jamhuri Day
                   - Utamaduni Day
+                  - Restoration Day
               - name: date
                 label: Date of the activity
                 hint: Usually the day itself. If you hold it on another date, the calendar shows it there and notes the official date.
