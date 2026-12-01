@@ -1,6 +1,100 @@
 {
   "albums": [
     {
+      "day": "Restoration Day",
+      "date": "2026-11-21",
+      "title": "Restoration in Progress!",
+      "description": "",
+      "cover": "/Images/uploads/pasted-image-1796111553925.webp",
+      "items": [
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111298229.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111408326.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111447118.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111466926.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111491648.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111580069.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111595123.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111608630.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111621481.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111635652.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111651985.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111668393.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111683983.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111697187.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111727761.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111761434.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1796111779151.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
       "day": "Mazingira Day",
       "date": "2026-10-10",
       "title": "Mazingira Day mangrove planting",
