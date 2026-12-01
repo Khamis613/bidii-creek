@@ -53,9 +53,9 @@
       ["Leadership and Team", "Pages/team.html"],
       ["Our Partners", "Pages/partners.html"]
     ]},
-    { label: "OUR WORK", href: "Pages/our-work.html", sub: [
-      ["Projects and Impacts", "Pages/our-work.html#projects"],
-      ["Community Education", "Pages/our-work.html#education"],
+    { label: "OUR WORK", href: "Pages/projects.html", sub: [
+      ["Projects and Impacts", "Pages/projects.html"],
+      ["Community Education", "Pages/education.html"],
       ["Biodiversity Conservation", "Pages/our-work.html#biodiversity"],
       ["Research and Monitoring", "Pages/our-work.html#research"]
     ]},
@@ -347,7 +347,7 @@
     },
     quick: [
       ["About Us", "Pages/history.html"],
-      ["Our Work", "Pages/our-work.html"],
+      ["Our Work", "Pages/projects.html"],
       ["News", "Pages/news.html"],
       ["Events", "Pages/events.html"],
       ["Visit Us", "Pages/visit.html"],
