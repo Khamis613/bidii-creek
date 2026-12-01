@@ -478,7 +478,7 @@
 
     if (!FORM_ENDPOINT) {
       window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
-      showStatus("Thank you, " + first + "! Your email app should now open with your application ready." +
+      showStatus("Thank you, " + first + "! " +
         (type === "student" ? " Remember to attach your attachment letter, CV and student ID before sending." : "") +
         " We will review it and reply to " + d.email + " once it is approved.");
       return;
