@@ -308,3 +308,16 @@
   display: block; width: calc(100% - 3rem); margin: 1.25rem 1.5rem 1.5rem;
   padding: .95rem 1rem; font-size: 1.05rem; text-align: center;
 }
+/* ---------- Out of stock ---------- */
+.stock-note {
+  display: inline-flex; align-items: center; gap: .45rem;
+  margin: 0 0 .9rem; padding: .3rem .85rem; border-radius: 999px;
+  background: #f6ead6; color: var(--bark-dark);
+  font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+}
+.stock-note::before {                      /* small brown dot */
+  content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--bark);
+}
+.product.out-of-stock .product-img { filter: grayscale(.6); opacity: .75; }   /* faded photo */
+.product.out-of-stock button:disabled,
+.product.out-of-stock input:disabled { opacity: .45; cursor: not-allowed; }

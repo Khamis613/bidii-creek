@@ -56,8 +56,8 @@
     { label: "OUR WORK", href: "Pages/projects.html", sub: [
       ["Projects and Impacts", "Pages/projects.html"],
       ["Community Education", "Pages/education.html"],
-      ["Biodiversity Conservation", "Pages/our-work.html#biodiversity"],
-      ["Research and Monitoring", "Pages/our-work.html#research"]
+      ["Biodiversity Conservation", "Pages/biodiversity.html"],
+      ["Research and Monitoring", "Pages/research.html"]
     ]},
     { label: "NEWS &amp; EVENTS", href: "Pages/news.html", sub: [
       ["News", "Pages/news.html"],

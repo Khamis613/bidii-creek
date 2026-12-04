@@ -42,6 +42,10 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); }
+/* Nothing can make the page wider than the screen, so it cannot be dragged sideways on phones.
+   (clip, unlike hidden, keeps the sticky header working) */
+html { overflow-x: hidden; overscroll-behavior-x: none; }
+body { overflow-x: clip; overscroll-behavior-x: none; }
 body {
   margin: 0;
   font-family: var(--font-body);
@@ -447,6 +451,72 @@ header.site.scrolled { box-shadow: var(--shadow); }
   .intro-media { margin-right: 1rem; }
 }
 
+/* ---------- Mission, vision and core values (home page, below the introduction) ---------- */
+.mvv {
+  display: grid; grid-template-columns: .95fr 1.35fr 1.2fr; gap: 1.25rem;   /* vision is the widest card */
+  margin-top: clamp(3rem, 6vw, 4.5rem);
+}
+.mvv-card {
+  position: relative; overflow: hidden;
+  padding: 1.75rem 1.6rem 1.9rem;
+  border-radius: 14px;
+  transition: transform .2s, box-shadow .2s;
+}
+.mvv-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+.mvv-card h3 {
+  margin: 0 0 .6rem;
+  font-family: var(--font-body); font-weight: 700; font-size: .8rem;
+  letter-spacing: .16em; text-transform: uppercase;
+}
+.mvv-card p {
+  margin: 0;
+  font-family: var(--font-head); font-size: clamp(1.2rem, 2vw, 1.4rem); line-height: 1.35;
+}
+.mvv-icon {
+  width: 54px; height: 54px; margin-bottom: 1.1rem; border-radius: 50%;
+  display: grid; place-items: center;
+}
+.mvv-icon svg { width: 28px; height: 28px; }
+.mvv-card::after {                      /* large faded leaf in the corner */
+  content: ""; position: absolute; right: -28px; bottom: -28px;
+  width: 130px; height: 130px; border-radius: 0 100% 0 100%;
+  transform: rotate(-20deg); opacity: .08; background: currentColor;
+  pointer-events: none;
+}
+
+/* Mission: forest green */
+.mvv-card.mission { background: var(--forest-800); color: var(--white); }
+.mvv-card.mission h3 { color: var(--mint); }
+.mvv-card.mission .mvv-icon { background: rgba(255,255,255,.1); color: var(--leaf-bright); }
+
+/* Vision: white with a brown top */
+.mvv-card.vision { background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--bark); color: var(--forest-800); }
+.mvv-card.vision h3 { color: var(--bark); }
+.mvv-card.vision .mvv-icon { background: #f6ead6; color: var(--bark); }
+
+/* Core values: soft green with tags */
+.mvv-card.values { background: var(--mint-soft); border: 1px solid var(--mint); color: var(--forest-800); }
+.mvv-card.values h3 { color: var(--forest-700); }
+.mvv-card.values .mvv-icon { background: var(--white); color: var(--leaf); }
+.value-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.value-list li {
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .4rem .85rem; border-radius: 999px;
+  background: var(--white); border: 1px solid var(--mint);
+  font-size: .9rem; font-weight: 600; color: var(--forest-800);
+}
+.value-list li::before {                /* small leaf-green dot */
+  content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--leaf);
+}
+
+@media (max-width: 960px) {
+  .mvv { grid-template-columns: 1fr 1fr; }
+  .mvv-card.values { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .mvv { grid-template-columns: 1fr; }
+}
+
 /* ---------- Featured projects ---------- */
 .project-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(6, 1fr); }
 .project-card {
@@ -533,7 +603,7 @@ header.site.scrolled { box-shadow: var(--shadow); }
 .partners .section-head { max-width: 720px; }
 
 .partner-marquee {
-  overflow: hidden;
+  position: relative; overflow: hidden;            /* keeps the moving logos inside (needed on iPhones) */
   /* logos fade in and out at the edges */
   -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
           mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
