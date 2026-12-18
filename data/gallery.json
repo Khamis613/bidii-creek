@@ -2,6 +2,65 @@
   "albums": [
     {
       "day": "Restoration Day",
+      "date": "2026-12-15",
+      "title": "M-Pesa Foundation GWR site planting",
+      "description": " M-Pesa Foundation and Bidii Creek joined hands to plant 1,200 Avicennia marina seedlings at the Guinness World Record site established through the partnership between the KENYA SCOUTS ASSOCIATION and M-PESA Foundation.",
+      "cover": "/Images/uploads/pasted-image-1797581584747.webp",
+      "items": [
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581627039.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581645680.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581662870.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581677488.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581694662.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581710548.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581725254.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581234231.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581758109.webp",
+          "caption": ""
+        },
+        {
+          "type": "photo",
+          "image": "/Images/uploads/pasted-image-1797581779190.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "day": "Restoration Day",
       "date": "2026-11-21",
       "title": "Restoration in Progress!",
       "description": "Bidii creek CBO made a succressful restoration exercise on planting 𝟏,𝟎𝟎𝟎 𝐀𝐯𝐢𝐜𝐞𝐧𝐧𝐢𝐚 𝐦𝐚𝐫𝐢𝐧𝐚 seedlings.",
