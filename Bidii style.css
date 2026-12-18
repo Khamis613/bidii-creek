@@ -485,14 +485,14 @@ header.site.scrolled { box-shadow: var(--shadow); }
 }
 
 /* Mission: forest green */
-.mvv-card.mission { background: var(--forest-800); color: var(--white); }
-.mvv-card.mission h3 { color: var(--mint); }
-.mvv-card.mission .mvv-icon { background: rgba(255,255,255,.1); color: var(--leaf-bright); }
+.mvv-card.mission { background: var(--mint-soft); color: var(--forest-800); }
+.mvv-card.mission h3 { color: var(--forest-700); }
+.mvv-card.mission .mvv-icon { background: var(--white) ; color: var(--leaf); }
 
 /* Vision: white with a brown top */
-.mvv-card.vision { background: var(--white); border: 1px solid var(--line); border-top: 4px solid var(--bark); color: var(--forest-800); }
-.mvv-card.vision h3 { color: var(--bark); }
-.mvv-card.vision .mvv-icon { background: #f6ead6; color: var(--bark); }
+.mvv-card.vision { background: var(--mint-soft); border: 1px solid var(--mint); border-top: 4px solid var(--mint); color: var(--forest-800); }
+.mvv-card.vision h3 { color: var(--forest-700); }
+.mvv-card.vision .mvv-icon { background: var(--white); color: var(--leaf); }
 
 /* Core values: soft green with tags */
 .mvv-card.values { background: var(--mint-soft); border: 1px solid var(--mint); color: var(--forest-800); }
